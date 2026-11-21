@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A practical, printable first-pass SEO review worksheet for Saudi business websites.">
+  <link rel="canonical" href="https://www.fazildigital.com/resources/saudi-business-website-seo-review-checklist.html">
+  <title>Saudi Business Website SEO Review Checklist | Fazil Digital</title>
+  <style>
+    :root { color-scheme: light; --ink: #161616; --muted: #5e5b55; --line: #d8d4cb; --paper: #fff; --accent: #bd7b09; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f2f0eb; color: var(--ink); font: 16px/1.55 Arial, Helvetica, sans-serif; }
+    main { width: min(100% - 32px, 900px); margin: 32px auto; padding: clamp(24px, 5vw, 56px); background: var(--paper); }
+    .topline { display: flex; justify-content: space-between; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; color: var(--muted); font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { max-width: 720px; margin: 28px 0 12px; font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.03; letter-spacing: -.045em; }
+    .intro { max-width: 700px; color: #414141; font-size: 1.08rem; }
+    .meta { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 28px 0; }
+    .line { min-height: 34px; border-bottom: 1px solid var(--line); color: var(--muted); }
+    h2 { margin: 30px 0 8px; font-size: 1.28rem; }
+    .hint { margin: 0 0 12px; color: var(--muted); font-size: .93rem; }
+    table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: .92rem; }
+    th, td { padding: 11px 8px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { background: #f6f4ef; font-size: .78rem; letter-spacing: .04em; }
+    th:first-child { width: 36%; }
+    th:nth-child(2) { width: 25%; }
+    th:nth-child(3) { width: 39%; }
+    .check { display: inline-flex; align-items: center; gap: 5px; margin: 3px 8px 3px 0; white-space: nowrap; }
+    input[type="checkbox"] { width: 16px; height: 16px; accent-color: var(--accent); }
+    .notes { min-height: 48px; }
+    .next { margin-top: 26px; padding: 20px; background: #f6f4ef; }
+    .next h2 { margin-top: 0; }
+    .next ol { margin-bottom: 0; padding-left: 20px; }
+    footer { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: .82rem; }
+    a { color: #6b4400; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    .actions { display: flex; gap: 10px; margin: 22px 0 0; }
+    button { padding: 10px 16px; border: 1px solid var(--ink); background: var(--ink); color: #fff; font: inherit; cursor: pointer; }
+    @media (max-width: 620px) {
+      main { width: 100%; margin: 0; padding: 24px 18px 36px; }
+      .topline { font-size: .68rem; }
+      .meta { grid-template-columns: 1fr; gap: 12px; }
+      table, tbody, tr, td { display: block; }
+      thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+      tr { margin: 12px 0; border: 1px solid var(--line); }
+      td { border: 0; border-bottom: 1px solid var(--line); }
+      td:last-child { border-bottom: 0; }
+      td::before { display: block; margin-bottom: 4px; color: var(--muted); font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+      td:nth-child(1)::before { content: "Review question"; }
+      td:nth-child(2)::before { content: "Status"; }
+      td:nth-child(3)::before { content: "Evidence and next step"; }
+    }
+    @media print {
+      @page { size: A4; margin: 14mm; }
+      body { background: #fff; font-size: 10pt; }
+      main { width: 100%; margin: 0; padding: 0; }
+      .actions { display: none; }
+      h1 { font-size: 28pt; }
+      h2 { break-after: avoid; }
+      tr { break-inside: avoid; }
+      .next { background: #fff; border: 1px solid var(--line); }
+      a { color: #111; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="topline"><span>Fazil Digital · Saudi Arabia</span><span>Website review worksheet</span></div>
+    <h1>Saudi business website SEO review checklist</h1>
+    <p class="intro">A practical first-pass review of whether important pages can be found, understood and used. This worksheet does not produce a ranking score or replace a technical audit. Mark “Unknown” whenever evidence is missing.</p>
+    <div class="meta"><div class="line">Website / priority page:</div><div class="line">Review date:</div><div class="line">Reviewer / owner:</div><div class="line">Customer task:</div></div>
+
+    <h2>1 · Search visibility and indexing</h2>
+    <p class="hint">Use Search Console if you have access. Keep indexed information separate from a live test.</p>
+    <table><thead><tr><th>Review question</th><th>Status</th><th>Evidence, owner and next action</th></tr></thead><tbody>
+      <tr><td>Can you inspect the exact priority URL and record the date and status?</td><td><label class="check"><input type="checkbox"> Yes</label><label class="check"><input type="checkbox"> No</label><label class="check"><input type="checkbox"> Unknown</label></td><td class="notes"></td></tr>
+      <tr><td>Does the Google-selected canonical match the intended page URL?</td><td><label class="check"><input type="checkbox"> Yes</label><label class="check"><input type="checkbox"> No</label><label class="check"><input type="checkbox"> Unknown</label></td><td class="notes"></td></tr>
+      <tr><td>Are clicks, impressions, CTR and average position recorded with country, page and date filters?</td><td><label class="check"><input type="checkbox"> Yes</label><label class="check"><input type="checkbox"> No</label><label class="check"><input type="checkbox"> Unknown</label></td><td class="notes"></td></tr>
+    </tbody></table>
+
+    <h2>2 · Mobile use and page clarity</h2>
+    <table><thead><tr><th>Review question</th><th>Status</th><th>Evidence, owner and next action</th></tr></thead><tbody>
+      <tr><td>On a phone, can a visitor quickly understand the service, audience and location served?</td><td><label class="check"><input type="checkbox"> Yes</label><label class="check"><input type="checkbox"> No</label><label class="check"><input type="checkbox"> Unknown</label></td><td class="notes"></td></tr>
+      <tr><td>Can the visitor read, navigate and use the key controls without zooming or horizontal scrolling?</td><td><label class="check"><input type="checkbox"> Yes</label><label class="check"><input type="checkbox"> No</label><label class="check"><input type="checkbox"> Unknown</label></td><td class="notes"></td></tr>
+      <tr><td>Are the offer, deliverables, limitations and next step explained in plain language?</td><td><label class="check"><input type="checkbox"> Yes</label><label class="check"><input type="checkbox"> No</label><label class="check"><input type="checkbox"> Unknown</label></td><td class="notes"></td></tr>
+    </tbody></table>
+
+    <h2>3 · Content, trust and internal links</h2>
+    <table><thead><tr><th>Review question</th><th>Status</th><th>Evidence, owner and next action</th></tr></thead><tbody>
+      <tr><td>Does the page answer a real customer question with useful, current detail?</td><td><label class="check"><input type="checkbox"> Yes</label><label class="check"><input type="checkbox"> No</label><label class="check"><input type="checkbox"> Unknown</label></td><td class="notes"></td></tr>
+      <tr><td>Can the facts, credentials, locations and published results be verified and approved?</td><td><label class="check"><input type="checkbox"> Yes</label><label class="check"><input type="checkbox"> No</label><label class="check"><input type="checkbox"> Unknown</label></td><td class="notes"></td></tr>
+      <tr><td>Can visitors reach this page from a relevant hub, and do its links describe their destinations?</td><td><label class="check"><input type="checkbox"> Yes</label><label class="check"><input type="checkbox"> No</label><label class="check"><input type="checkbox"> Unknown</label></td><td class="notes"></td></tr>
+      <tr><td>Are Arabic and English versions accurate, reviewed and connected where both exist?</td><td><label class="check"><input type="checkbox"> Yes</label><label class="check"><input type="checkbox"> No</label><label class="check"><input type="checkbox"> Unknown</label></td><td class="notes"></td></tr>
+    </tbody></table>
+
+    <h2>4 · Enquiry path and measurement</h2>
+    <table><thead><tr><th>Review question</th><th>Status</th><th>Evidence, owner and next action</th></tr></thead><tbody>
+      <tr><td>Do the form, phone and WhatsApp details lead to the correct business?</td><td><label class="check"><input type="checkbox"> Yes</label><label class="check"><input type="checkbox"> No</label><label class="check"><input type="checkbox"> Unknown</label></td><td class="notes"></td></tr>
+      <tr><td>Is the requested information and expected follow-up clear to visitors?</td><td><label class="check"><input type="checkbox"> Yes</label><label class="check"><input type="checkbox"> No</label><label class="check"><input type="checkbox"> Unknown</label></td><td class="notes"></td></tr>
+      <tr><td>Are contact clicks, submitted enquiries and qualified leads defined as separate stages?</td><td><label class="check"><input type="checkbox"> Yes</label><label class="check"><input type="checkbox"> No</label><label class="check"><input type="checkbox"> Unknown</label></td><td class="notes"></td></tr>
+    </tbody></table>
+
+    <section class="next"><h2>Prioritized action</h2><p>Fix a verified blocker before polishing minor details. For each action, write:</p><ol><li>Priority URL and evidence</li><li>Next change and responsible owner</li><li>Acceptance check and review date</li></ol></section>
+    <p class="hint">To keep a paper or PDF copy, use your browser's Print command. No form data is sent or stored.</p>
+    <footer><p>Reference: <a href="https://support.google.com/webmasters/answer/9012289?hl=en">Search Console URL Inspection</a> · <a href="https://developers.google.com/search/docs/crawling-indexing/links-crawlable">Crawlable links</a> · <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content">People-first content</a></p><p>Prepared by Fazil Digital. Review your own evidence; this worksheet does not inspect a website or make ranking predictions.</p></footer>
+  </main>
+</body>
+</html>

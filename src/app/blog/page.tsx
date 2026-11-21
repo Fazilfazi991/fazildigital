@@ -6,10 +6,10 @@ import { saudiArticles } from "@/data/saudi-articles";
 import "../calicut-editorial.css";
 import "../editorial-pages.css";
 
-export const metadata = pageMetadata({ title: "Saudi SEO Insights & Practical Guides", description: "Practical Saudi SEO guidance on services, pricing factors, Riyadh strategy, Arabic and English search, local visibility, technical SEO, content and measurement.", path: "/blog/" });
+export const metadata = pageMetadata({ title: "Saudi SEO Insights & Practical Guides", description: "Practical Saudi SEO guidance on service scope, B2B growth, website reviews, local visibility, content and measurement.", path: "/blog/" });
 const featuredSlugs = new Set(saudiArticles.map(post => post.slug));
 const calicutSlugs = new Set(calicutArticles.map(post => post.slug));
-const topics = ["SEO strategy", "Scope & pricing", "Riyadh", "Arabic & English", "Local search", "Technical SEO", "Original content", "Measurement"];
+const topics = ["SEO strategy", "Scope & pricing", "Riyadh", "Arabic & English", "Local search", "Technical SEO", "Original content", "Measurement", "B2B organic growth", "Owner website review"];
 
 export default function BlogPage() {
   const archive = blogPosts.filter(post => !featuredSlugs.has(post.slug) && !calicutSlugs.has(post.slug)).sort((a, b) => new Date(b.lastModified || b.date).getTime() - new Date(a.lastModified || a.date).getTime());

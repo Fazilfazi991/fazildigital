@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { blogPosts } from "@/data/blog";
 import { saudiArticles } from "@/data/saudi-articles";
-import { approvedSaudiCommercialPaths, canonicalURL, preservedCaseStudyPaths, preservedCityHubPaths, preservedLegacyCombinationPaths, preservedLegacyServicePaths, staticContentPaths } from "@/data/seo-routes";
+import { approvedSaudiCommercialPaths, canonicalURL, preservedCaseStudyPaths, preservedCityHubPaths, preservedLegacyCombinationPaths, preservedLegacyServicePaths, siteOrigin, staticContentPaths } from "@/data/seo-routes";
 
 /** Single sitemap authority. Legacy URLs remain indexable until evidence-backed review. */
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -18,5 +18,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const post of articles.values()) {
     entries.push({ url: canonicalURL(`/blog/${post.slug}`), lastModified: new Date(post.lastModified || post.date) });
   }
+  entries.push({ url: `${siteOrigin}/resources/saudi-business-website-seo-review-checklist.html`, lastModified: new Date("2026-11-21T00:00:00.000Z") });
   return entries.sort((a, b) => a.url.localeCompare(b.url));
 }

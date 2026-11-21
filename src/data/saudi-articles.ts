@@ -291,6 +291,93 @@ export const saudiArticles: BlogPost[] = [
       <p>For help connecting reporting to an executable programme, explore <a href="/services/seo/">SEO services</a>. If the evidence points to page discovery or indexing issues, the <a href="/services/technical-seo/">technical SEO scope</a> describes that investigation.</p>
     `,
   },
+  {
+    slug: "seo-for-b2b-companies-saudi-arabia",
+    title: "SEO for B2B Companies in Saudi Arabia: Make Capabilities Easier to Evaluate",
+    category: "B2B Marketing",
+    date: "November 21, 2026",
+    lastModified: "2026-11-21",
+    excerpt: "A practical way for Saudi B2B teams to map search questions to real capability pages, publish verifiable details and measure qualified interest without promising procurement outcomes.",
+    primaryKeyword: "SEO for B2B companies in Saudi Arabia",
+    searchIntent: "Informational / B2B organic growth planning",
+    targetAudience: "Saudi B2B business owners and marketing leads planning organic search",
+    content: `
+      <p>For a business that sells to other businesses, SEO work should help a potential buyer understand what the company actually does, whether the offer fits, and how to take the next step. That begins with clear, accurate pages and crawlable links. It does not guarantee a tender invitation, supplier approval, request for quotation or commercial result.</p>
+      <p>This guide is a planning framework for Saudi B2B teams. It makes no claim about the size of the Saudi B2B search market or the behaviour of every buyer. Use your own sales conversations, product documentation and Search Console data to decide which questions deserve a page.</p>
+      <h2>Start with the questions your sales team hears</h2>
+      <p>List the real questions a prospective customer asks before a conversation, during evaluation and when confirming an enquiry. For each question, note who can answer it and what evidence is safe and accurate to publish. A short interview with sales, operations and a subject expert is often a better starting point than assuming a keyword list describes the entire buying process.</p>
+      <p>Separate information about your company from information that helps a buyer assess a specific offer. A capability page may need to explain scope, operating conditions, specifications, supported sectors, documentation, delivery constraints and the best contact route. Include only details your team can verify and maintain.</p>
+      <h2>Give each important offer a clear destination</h2>
+      <p>Assign one appropriate page to each distinct service, product family or capability. Do not create near-identical pages for every city, industry or keyword variation. A page is useful when it adds real information for that audience; a changed place name alone does not make a new destination valuable.</p>
+      <p>Use this hypothetical planning map as a starting point, then replace it with your actual offer and customer questions:</p>
+      <table><thead><tr><th>Buyer question</th><th>Possible destination</th><th>Evidence to confirm</th></tr></thead><tbody>
+        <tr><td>What capability is available?</td><td>Capability or service page</td><td>Current scope, specifications and exclusions</td></tr>
+        <tr><td>Can this fit our application?</td><td>Application explanation</td><td>Reviewed technical details and use conditions</td></tr>
+        <tr><td>How do we assess the supplier?</td><td>Company or documentation page</td><td>Current, approved credentials and policies</td></tr>
+        <tr><td>How can we discuss a requirement?</td><td>Relevant enquiry page</td><td>Working contact route and clear next step</td></tr>
+      </tbody></table>
+      <p>The table is illustrative. It is not a claim about a typical procurement sequence or a particular Saudi business.</p>
+      <h2>Make technical details useful and trustworthy</h2>
+      <p>Where a specification, certification, product standard or compliance statement matters, ask the responsible subject expert to verify the wording and its current status. Identify the applicable product or service, the document date where relevant, any limitations, and a contact who can answer a follow-up question. Do not imply certification, approval or government relationships that you cannot substantiate.</p>
+      <p>Publish only files and details that your organization is authorized to share. Keep the main explanation in readable page text and provide a document link as supporting material. This helps people understand the offer before they decide whether the document applies.</p>
+      <h2>Connect the pages with clear internal links</h2>
+      <p>Link from the main service or sector overview to the relevant capability pages. Link from each explanation to the next useful detail or enquiry step. Write anchor text that describes the destination so visitors can understand the link before opening it. Google's <a href="https://developers.google.com/search/docs/crawling-indexing/links-crawlable">link guidance</a> recommends crawlable links with descriptive text.</p>
+      <p>Check that the important pages are reachable from the site's navigation or a relevant hub, and that a reader can return to the broader offer. An internal link is useful when it improves discovery for a person; repeating the same keyword phrase across every page is not a linking strategy.</p>
+      <h2>Plan Arabic and English with real editorial support</h2>
+      <p>Decide whether both languages serve a distinct audience or customer task for each page. If they do, commission qualified Arabic research and review, and make sure the translated specifications and enquiry path remain accurate. Google's <a href="https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites">multilingual site guidance</a> explains how to indicate related language or regional versions where they exist.</p>
+      <p>Do not publish an automatic translation as a finished B2B capability page. If a reviewed Arabic version is not ready, keep the available version accurate and make its language clear rather than implying that a complete translation exists.</p>
+      <h2>Measure search visibility and business enquiries separately</h2>
+      <p>In Search Console, compare the relevant query and landing-page groups for consistent date ranges and countries. Keep clicks, impressions, CTR and average position together, and remember that a page report does not explain whether an enquiry is a suitable sales opportunity. The <a href="https://support.google.com/webmasters/answer/7576553?hl=en">Performance report documentation</a> describes these search metrics and their dimensions.</p>
+      <p>Define business stages with your team: a contact click is an interaction, a submitted enquiry is a request, and a qualified opportunity requires a separate assessment against your actual criteria. Record only aggregate outcomes in shared reporting. Do not put contact names, enquiry messages or sensitive customer details into analytics labels.</p>
+      <h2>A useful first planning exercise</h2>
+      <ol>
+        <li>Choose one real offer and the customer group it serves.</li>
+        <li>Collect the questions your team can answer with current evidence.</li>
+        <li>Assign those questions to existing pages before proposing a new URL.</li>
+        <li>Identify missing, outdated or unapproved details and name an owner.</li>
+        <li>Connect the relevant pages with descriptive links.</li>
+        <li>Set a dated visibility baseline and keep enquiry qualification separate.</li>
+      </ol>
+      <p>For the wider workstreams that may support this plan, see <a href="/services/seo/">SEO services for Saudi businesses</a>, the <a href="/services/technical-seo/">technical SEO scope</a> and the guide to <a href="/blog/organic-content-strategy-saudi-businesses/">building an organic content plan</a>. The Dammam page discusses supplier discovery as one possible local consideration, not as a substitute for a national B2B strategy.</p>
+    `,
+  },
+  {
+    slug: "saudi-business-website-seo-review-checklist",
+    title: "Saudi Business Website SEO Review Checklist: A Practical Worksheet",
+    category: "SEO Technical",
+    date: "November 21, 2026",
+    lastModified: "2026-11-21",
+    excerpt: "A practical first-pass worksheet for owners to review visibility, mobile use, service clarity, links, content, contact paths and measurement before deciding what needs specialist investigation.",
+    primaryKeyword: "Saudi business website SEO review checklist",
+    searchIntent: "Informational / website review worksheet",
+    targetAudience: "Saudi business owners and marketing teams reviewing their website",
+    content: `
+      <p>This owner-facing worksheet helps you review whether a visitor can find, understand and act on the important parts of your website. It is not a technical audit, a live inspection or a score of your site's ranking potential. Use <strong>Yes</strong>, <strong>No</strong> or <strong>Unknown</strong>, then record the page, evidence, owner and next step. Unknown is a useful result when a setting needs a developer or SEO specialist to verify it.</p>
+      <p><a href="/resources/saudi-business-website-seo-review-checklist.html" download>Download the printable Saudi business website SEO review checklist</a>. The worksheet opens as a clean print-ready file; use your browser's Print command to save it as a PDF if helpful.</p>
+      <h2>1. Choose the page and the customer task</h2>
+      <ul><li>What service, product or capability does this page explain?</li><li>Which customer is it intended to help?</li><li>What should the visitor be able to understand or do next?</li><li>Can an owner confirm that the offer and contact details are current?</li></ul>
+      <h2>2. Check whether the page appears in Google</h2>
+      <ul><li>Search the exact URL in Google Search Console's URL Inspection tool, if you have access.</li><li>Record the date, indexed status and Google-selected canonical shown in the indexed report.</li><li>Keep a live test result separate from the indexed report; a successful live test does not prove indexing.</li><li>If you do not have access or the result is unclear, mark it Unknown rather than requesting repeated indexing.</li></ul>
+      <p>Google explains what the <a href="https://support.google.com/webmasters/answer/9012289?hl=en">URL Inspection tool</a> reports. Follow the evidence for the page in question; do not infer a technical fault from an absent search snippet alone.</p>
+      <h2>3. Test one important mobile journey</h2>
+      <ul><li>Open the page on a phone and check whether its main service and location are clear.</li><li>Try the primary navigation, any key internal link and the contact action.</li><li>Check that text can be read without zooming and that controls can be tapped comfortably.</li><li>Note the device, date and specific obstacle. Do not treat one device test as a full performance measurement.</li></ul>
+      <h2>4. Review the page's promise and evidence</h2>
+      <ul><li>Does the first screen explain what is offered and whom it serves?</li><li>Are deliverables, exclusions and next steps described plainly?</li><li>Can each factual claim, credential, location or result be verified and approved?</li><li>Are examples clearly identified as hypothetical when they are not client work?</li></ul>
+      <h2>5. Follow the links to and from the page</h2>
+      <ul><li>Can a visitor reach this page from the homepage, a relevant service hub or navigation?</li><li>Do links from related guides lead to the most relevant service destination?</li><li>Does each link label describe where it goes?</li><li>Do old or alternate URLs redirect to an appropriate current destination without an unnecessary chain?</li></ul>
+      <p>Google's <a href="https://developers.google.com/search/docs/crawling-indexing/links-crawlable">crawlable link guidance</a> is a useful reference for checking links that people and crawlers can follow.</p>
+      <h2>6. Check that the content answers a real question</h2>
+      <ul><li>Does the explanation add useful detail beyond a generic service description?</li><li>Are technical or local details reviewed by someone qualified to confirm them?</li><li>Is the language and any translation accurate for the intended audience?</li><li>Would the next related link help a reader make a sensible decision?</li></ul>
+      <p>Google's <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content">people-first content guidance</a> can help teams review usefulness. It does not provide a checklist score or promise a ranking outcome.</p>
+      <h2>7. Walk through the enquiry path without sending a real enquiry</h2>
+      <ul><li>Can you find the contact options from the priority page?</li><li>Do the form, phone and WhatsApp details point to the correct business?</li><li>Can a visitor understand what information is requested and what happens next?</li><li>Use a test environment for form submission; do not send a fabricated live enquiry to the business inbox.</li></ul>
+      <h2>8. Keep the measurement useful and private</h2>
+      <ul><li>Record the Search Console country, device, page/query filter and complete comparison dates.</li><li>Keep impressions, clicks, CTR and average position together; an average position is not a fixed rank.</li><li>Record the release date and what changed so later comparisons have context.</li><li>Separate contact clicks, submitted requests and owner-confirmed qualified enquiries.</li><li>Keep names, email addresses, phone numbers and enquiry text out of analytics and shared scorecards.</li></ul>
+      <h2>Turn observations into a small action list</h2>
+      <p>Prioritize a verified blocker before refining wording. For each item, name the affected URL, evidence, person responsible, acceptance check and review date. Do not add a new page or redirect an old URL until its intent, existing history and suitable destination have been checked.</p>
+      <p>For help with technical discovery and validation, explore <a href="/services/technical-seo/">technical SEO services</a>. For a wider search plan across content, local visibility and commercial pages, see <a href="/services/seo/">SEO services in Saudi Arabia</a>.</p>
+    `,
+  },
 ];
 
 export const saudiArticleSlugs = saudiArticles.map(article => article.slug);
